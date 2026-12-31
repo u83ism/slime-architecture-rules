@@ -82,6 +82,15 @@ export const RULE_CATALOG: readonly RuleDefinition[] = [
     },
     severity: [[1, "error"]],
   },
+  {
+    id: "unused-exception",
+    axis: "domain",
+    summary: {
+      ja: "行数・ファイル数の上限の例外が要らなくなっている（上限以内に収まっている、対象が無い、検査の対象外。例外を消す）",
+      en: "An exception to the file or folder size limit is no longer needed (within the limit, nothing at that path, or not checked; delete the exception)",
+    },
+    severity: [[1, "error"]],
+  },
 
   // ---- 全Lv: 層ファイルの名前（RECOGNIZED_FILES） ----
   {

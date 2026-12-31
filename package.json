@@ -1,6 +1,6 @@
 {
   "name": "@u83ism/architecture-rules",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Shared architecture rule definitions for Slime Architecture — levels, layers, folder patterns, and severity types.",
   "type": "module",
   "main": "./dist/index.js",

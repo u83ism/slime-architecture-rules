@@ -54,6 +54,7 @@ Severity: 💡 Hint = information, ⚠️ Warning = likely problem, ❌ Error = 
 
 - ❌ Error — A file exceeds 300 lines (default; layer files with their own size check are excluded; split it by responsibility)
 - ❌ Error — A folder holds more than 15 source files, tests excluded (default; split it into folders by concern)
+- ❌ Error — An exception to the file or folder size limit is no longer needed (within the limit, nothing at that path, or not checked; delete the exception)
 - ⚠️ Warning — A file in a layer location has a name close to, but not matching, a recognized layer file (e.g. `workfow.ts`); the FW will not pick it up and the level is misjudged
 - 💡 Hint — A file exceeds 200 lines (default; layer files with their own size check are excluded; consider splitting by responsibility while it is still easy)
 - 💡 Hint — A folder holds more than 10 source files, tests excluded (default)
